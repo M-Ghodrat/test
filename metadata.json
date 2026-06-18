@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Chat",
+  "description": "A clean and simple AI chatbot powered by Google's Gemini 3 Flash model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
